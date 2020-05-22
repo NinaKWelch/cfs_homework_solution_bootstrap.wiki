@@ -54,15 +54,20 @@
 
 These scripts are required for some of the Bootstrap's inbuilt functionality like menu toggle buttons, carousel  slides, modals and scroll behaviour.
 
-## Background and text colours
+## Background and text
 
 Use [color classes](https://getbootstrap.com/docs/4.5/utilities/colors/) to change background and text colour.
 
+Use [text alignment classes]() for aligning text
+
 1. Add classes of `bg-dark` and `text-white` to the `footer` element in _index.html_
 
+2. Add class of `text-center` to the `p` element in the footer
+
 ```
-<footer class="container-fluid bg-dark-text-white">
+<footer class="bg-dark text-white">
   //...
+  <p class=""text-center">Made with <span class="heart">&hearts;</span> by Code First Girls &copy; 2019</p>
 </footer>
 ```
 
@@ -76,7 +81,7 @@ There are **four** breakpoints that have their own classes and they are small (5
 
 Use [margin and padding classes](https://getbootstrap.com/docs/4.5/utilities/spacing/) to add responsive spacing to your elements.
 
-- Use `m-` class together with one of the six properties (0, 1, 2, 3, 4, 5 and auto) to add the same top, right, bottom and left margin to all screen sizes: `<div class="m-3"></div>`.
+- Use `m-` class together with one of the six properties (`0`, `1`, `2`, `3`, `4`, `5` and auto) to add the same top, right, bottom and left margin to all screen sizes: `<div class="m-3"></div>`.
 
 - Use `my-` for the same top and bottom margin: `<div class="my-1"></div>`.
 
@@ -88,7 +93,13 @@ Use [margin and padding classes](https://getbootstrap.com/docs/4.5/utilities/spa
 
 Same applies to padding, just use `p` instead of `m`
 
+1. Add classes of `py-3 py-md-4` to the `footer` element in _index.html_
 
+```
+<footer class="py-3 py-md-4 bg-dark text-white">
+  //...
+</footer>
+```
 
 ## Grid
 
