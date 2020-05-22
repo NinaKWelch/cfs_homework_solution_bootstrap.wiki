@@ -58,13 +58,9 @@ These scripts are required for some of the Bootstrap's inbuilt functionality lik
 
 Bootstrap uses a [flexbox grid](https://getbootstrap.com/docs/4.5/layout/grid/) for responsive layouts. In order to use the grid, the parent element has to be wrapped in a [container](https://getbootstrap.com/docs/4.5/layout/overview/) class.
 
-1. Add a class of `container-fluid` to `header`, `main` and `footer` elements in _index.html_
+1. Add a class of `container-fluid` to `header` and `footer` elements in _index.html_
 
 This creates a container that is as wide as the viewport.
-
-2. Add a class of `container-lg` to the `section` element in _index.html_
-
-This creates a container that has the maximum width of 960px.
 
 ```
 <body>
@@ -72,13 +68,7 @@ This creates a container that has the maximum width of 960px.
     //...
   </header>
 
-  <!-- Main -->
-  <main class="container-fluid">
-    //...
-    <section id="gallery" class="container-lg">
-      //...
-    </section>
-  </main>
+  //...
 
   <!-- Footer -->
   <footer class="container-fluid">
@@ -88,23 +78,31 @@ This creates a container that has the maximum width of 960px.
 </body>
 ```
 
-## Responsive images
 
-For [responsive images](https://getbootstrap.com/docs/4.5/content/images/), use the `img-fluid` class.
 
-1. Add a class of `img-fluid` to the images in _index.html_
+## Flex
+
+Use flex classes to [enable flex behaviours](https://getbootstrap.com/docs/4.5/utilities/flex/#enable-flex-behaviors)
+
+1. Add classes of `d-md-flex justify-content-between align-items-center align-self-center` to `section` element in _index.html_
+
+By using the class `d-md-flex` the flexbox alignment will apply only to screens that are 768px or wider
+
+2. Change the order of fimages with `order-md-` class
 
 ```
-<section id="gallery" class="container-lg">
-  <img src="./img/pic1.jpeg" class="img-fluid" alt="whaleshark">
-  <img src="./img/pic2.jpeg" class="img-fluid" alt="badger">
-  <img src="./img/pic3.jpeg" class="img-fluid" alt="cow">
+<section id="gallery" class="image-gallery d-md-flex justify-content-around align-items-center align-self-center">
+  <img src="./img/pic1.jpeg" class="order-md-1" alt="whaleshark">
+  <img src="./img/pic2.jpeg" class="order-md-3" alt="badger">
+  <img src="./img/pic3.jpeg" class="order-md-2" alt="cow">
 </section>
 ```
 
-## Background and text colors
+Because the images are 
 
-Use [color classes](https://getbootstrap.com/docs/4.5/utilities/colors/) to change background and text color.
+## Background and text colours
+
+Use [color classes](https://getbootstrap.com/docs/4.5/utilities/colors/) to change background and text colour.
 
 1. Add classes of `bg-dark` and `text-white` to the `footer` element in _index.html_
 
@@ -114,3 +112,36 @@ Use [color classes](https://getbootstrap.com/docs/4.5/utilities/colors/) to chan
 </footer>
 ```
 
+## Jumbotron
+
+Use [jumbotron component](https://getbootstrap.com/docs/4.5/components/jumbotron/) for creating hero displays
+
+1. Add the following classes to the hero section in _index.html_
+
+```
+<!-- Jumbotron -->
+<div class="jumbotron jumbotron-fluid">
+  <div class="container text-center">
+     <h2 class="display-4">Welcome to my first HTML page!</h2>
+     <p class="lead">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veniam labore ullam hic doloremque est debitis
+          temporibus tenetur nisi quibusdam nesciunt quo, eligendi quos error libero minus quod. Autem, sunt unde.
+     </p>
+     <button onclick="buttonAlert()" type="button" class="btn btn-primary btn-lg">Click me!</button>
+  </div>
+</div><!-- end of Jumbotron -->
+``` 
+
+## Responsive images
+
+For [responsive images](https://getbootstrap.com/docs/4.5/content/images/), use the `img-fluid` class.
+
+1. Add a class of `img-fluid` to the images in _index.html_
+
+```
+<section id="gallery">
+  <img src="./img/pic1.jpeg" class="img-fluid" alt="whaleshark">
+  <img src="./img/pic2.jpeg" class="img-fluid" alt="badger">
+  <img src="./img/pic3.jpeg" class="img-fluid" alt="cow">
+</section>
+```
