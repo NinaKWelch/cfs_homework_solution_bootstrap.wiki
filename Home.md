@@ -54,51 +54,59 @@
 
 These scripts are required for some of the Bootstrap's inbuilt functionality like menu toggle buttons, carousel  slides, modals and scroll behaviour.
 
-## Containers 
+## Background and text colours
 
-Bootstrap uses a [flexbox grid](https://getbootstrap.com/docs/4.5/layout/grid/) for responsive layouts. In order to use the grid, the parent element has to be wrapped in a [container](https://getbootstrap.com/docs/4.5/layout/overview/) class.
+Use [color classes](https://getbootstrap.com/docs/4.5/utilities/colors/) to change background and text colour.
 
-1. Add a class of `container-fluid` to `header` and `footer` elements in _index.html_
-
-This creates a container that is as wide as the viewport.
+1. Add classes of `bg-dark` and `text-white` to the `footer` element in _index.html_
 
 ```
-<body>
-  <header class="container-fluid">
-    //...
-  </header>
-
+<footer class="container-fluid bg-dark-text-white">
   //...
-
-  <!-- Footer -->
-  <footer class="container-fluid">
-    //...
-  </footer>
-  //...
-</body>
+</footer>
 ```
 
+## Responsive breakpoints
+
+Bootstrap uses media queries for [breakpoints](https://getbootstrap.com/docs/4.5/layout/overview/) so that you can create responsive layouts that adjust to different screen sizes. The default layout is for mobile phones that have a width of 575px or smaller.
+
+There are **four** breakpoints that have their own classes and they are small (576px), medium (768px), large (992px) and extra large (1200px). 
+
+## Margins and padding
+
+Use [margin and padding classes](https://getbootstrap.com/docs/4.5/utilities/spacing/) to add responsive spacing to your elements.
+
+- Use `m-` class together with one of the six properties (0, 1, 2, 3, 4, 5 and auto) to add the same top, right, bottom and left margin to all screen sizes: `<div class="m-3"></div>`.
+
+- Use `my-` for the same top and bottom margin: `<div class="my-1"></div>`.
+
+- Use `mx-` for the same right and left margin: `<div class="mx-2"></div>`.
+
+- Use `mt-` for top margin, `mr-` for right margin, `mb-` for bottom margin and `ml-` for left margin: `<div class="mt-3 mr-2 mb-4 ml-1"></div>`
+
+- Use `m-`, `my-`, `mx-`, `mt-`, `mr-`, `mb-` or `ml-` together with `sm-`, `md-`, `lg-` or `xl-` to add different size margin at various breakpoints: `<div class="m-sm-1 m-md-2 m-lg-3 m-xl-4"></div>`
+
+Same applies to padding, just use `p` instead of `m`
 
 
-## Flex
 
-Use flex classes to [enable flex behaviours](https://getbootstrap.com/docs/4.5/utilities/flex/#enable-flex-behaviors)
+## Grid
 
-1. Add classes of `d-md-flex justify-content-between align-items-center align-self-center` to `section` element in _index.html_
+Bootstrap uses a [flexbox grid](https://getbootstrap.com/docs/4.5/layout/grid/) for changes in the layout. Use `d-flex` classes to [enable flex behaviours](https://getbootstrap.com/docs/4.5/utilities/flex/#enable-flex-behaviors).
 
-By using the class `d-md-flex` the flexbox alignment will apply only to screens that are 768px or wider
+You can specify to which breakpoint the flex grid will be applied. For example, if you want the flex layout to take effect at screens larger than 768px, use the `d-md-flex` class.
 
-2. Change the order of fimages with `order-md-` class
+1. Add classes of `d-md-flex justify-content-around align-items-center` to the `section` element in _index.html_
+
+2. Change the order of images on screens larger than 768px with `order-md-` class
 
 ```
-<section id="gallery" class="image-gallery d-md-flex justify-content-around align-items-center align-self-center">
+<section id="gallery" class=""image-gallery d-md-flex justify-content-around align-items-centerr">
   <img src="./img/pic1.jpeg" class="order-md-1" alt="whaleshark">
   <img src="./img/pic2.jpeg" class="order-md-3" alt="badger">
   <img src="./img/pic3.jpeg" class="order-md-2" alt="cow">
 </section>
 ```
-
-Because the images are 
 
 ## Background and text colours
 
@@ -145,3 +153,30 @@ For [responsive images](https://getbootstrap.com/docs/4.5/content/images/), use 
   <img src="./img/pic3.jpeg" class="img-fluid" alt="cow">
 </section>
 ```
+
+## Containers 
+
+In order to use Bootstrap's default grid system, the parent element has to be wrapped in a [container](https://getbootstrap.com/docs/4.5/layout/overview/) class.
+
+1. Add a class of `container-fluid` to `header` and `footer` elements in _index.html_
+
+This creates a container that is as wide as the viewport.
+
+```
+<body>
+  <header class="container-fluid">
+    //...
+  </header>
+
+  //...
+
+  <!-- Footer -->
+  <footer class="container-fluid">
+    //...
+  </footer>
+  //...
+</body>
+```
+
+
+
