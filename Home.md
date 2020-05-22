@@ -215,8 +215,9 @@ If you do so, remember to add padding to the top of the main content as the fixe
 
 At this point, your homepage should look like this:
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590145134/homework_solution_bootstrap_1_qganyc.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_692/v1590145151/homework_solution_bootstrap_2_hnxgcj.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_600/v1590145134/homework_solution_bootstrap_1_qganyc.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_600/v1590145151/homework_solution_bootstrap_2_hnxgcj.png)
 ***
+
 # Page 2
 
 1. Copy the `footer` element from _index.html_ to _page2.html_
