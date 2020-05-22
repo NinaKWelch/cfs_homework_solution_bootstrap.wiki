@@ -58,7 +58,7 @@ These scripts are required for some of the Bootstrap's inbuilt functionality lik
 
 Use [color classes](https://getbootstrap.com/docs/4.5/utilities/colors/) to change background and text colour.
 
-Use [text alignment classes]() for aligning text
+Use [text alignment classes](https://getbootstrap.com/docs/4.5/utilities/text/) for aligning text.
 
 1. Add classes of `bg-dark` and `text-white` to the `footer` element in _index.html_
 
@@ -67,7 +67,7 @@ Use [text alignment classes]() for aligning text
 ```
 <footer class="bg-dark text-white">
   //...
-  <p class=""text-center">Made with <span class="heart">&hearts;</span> by Code First Girls &copy; 2019</p>
+  <p class="text-center">Made with <span class="heart">&hearts;</span> by Code First Girls &copy; 2019</p>
 </footer>
 ```
 
@@ -91,14 +91,32 @@ Use [margin and padding classes](https://getbootstrap.com/docs/4.5/utilities/spa
 
 - Use `m-`, `my-`, `mx-`, `mt-`, `mr-`, `mb-` or `ml-` together with `sm-`, `md-`, `lg-` or `xl-` to add different size margin at various breakpoints: `<div class="m-sm-1 m-md-2 m-lg-3 m-xl-4"></div>`
 
-Same applies to padding, just use `p` instead of `m`
+Same applies to padding, just use `p` instead of `m`.
 
 1. Add classes of `py-3 py-md-4` to the `footer` element in _index.html_
 
+2. Add a class of `mb-2` to the `div` element for the social links
+
+3. Add a class of `mr-3` to the first social link (Facebook)
+
 ```
 <footer class="py-3 py-md-4 bg-dark text-white">
+  <div class="mb-2">
+    <a href="https://www.facebook.com" class="social-link mr-3" aria-label="Facebook">
+       <i class="fab fa-facebook-f"></i>
+    </a>
+    //...
+  </div>
   //...
 </footer>
+```
+
+4. Add a class of `my-5` to the `section` element in _index.html_
+
+```
+<section id="gallery" class="image-gallery my-5">
+   //...
+</section>
 ```
 
 ## Grid
@@ -107,12 +125,35 @@ Bootstrap uses a [flexbox grid](https://getbootstrap.com/docs/4.5/layout/grid/) 
 
 You can specify to which breakpoint the flex grid will be applied. For example, if you want the flex layout to take effect at screens larger than 768px, use the `d-md-flex` class.
 
-1. Add classes of `d-md-flex justify-content-around align-items-center` to the `section` element in _index.html_
+1. Add classes of `d-flex justify-content-center` to the `div` element for the social links in the footer
 
-2. Change the order of images on screens larger than 768px with `order-md-` class
+2. Add classes of `d-inline-flex justify-content-center align-items-center` to the social links
 
 ```
-<section id="gallery" class=""image-gallery d-md-flex justify-content-around align-items-centerr">
+<div class="mb-2 d-flex justify-content-center">
+  <a
+     href="https://www.facebook.com"
+     class="social-link mr-3 d-inline-flex justify-content-center align-items-center"
+     aria-label="Facebook"
+  >
+     <i class="fab fa-facebook-f"></i>
+  </a>
+  <a
+    href="https://www.instagram.com"
+    class="social-link d-inline-flex justify-content-center align-items-center"
+    aria-label="Instagram"
+  >
+    <i class="fab fa-instagram"></i>
+  </a>
+</div>  
+```
+
+3. Add classes of `d-md-flex justify-content-around align-items-center` to the `section` element in _index.html_
+
+4. Change the order of images on screens larger than 768px with `order-md-` class
+
+```
+<section id="gallery" class=""image-gallery my-5 d-md-flex justify-content-around align-items-centerr">
   <img src="./img/pic1.jpeg" class="order-md-1" alt="whaleshark">
   <img src="./img/pic2.jpeg" class="order-md-3" alt="badger">
   <img src="./img/pic3.jpeg" class="order-md-2" alt="cow">
