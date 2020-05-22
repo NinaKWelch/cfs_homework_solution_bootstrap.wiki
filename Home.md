@@ -93,16 +93,16 @@ Use [margin and padding classes](https://getbootstrap.com/docs/4.5/utilities/spa
 
 Same applies to padding, just use `p` instead of `m`.
 
-1. Add classes of `py-3 py-md-4` to the `footer` element in _index.html_
+1. Add classes of `pt-4 pb-2` to the `footer` element in _index.html_
 
-2. Add a class of `mb-2` to the `div` element for the social links
+2. Add a class of `mb-3` to the `div` element for the social links
 
 3. Add a class of `mr-3` to the first social link (Facebook)
 
 ```
-<footer class="py-3 py-md-4 bg-dark text-white">
-  <div class="mb-2">
-    <a href="https://www.facebook.com" class="social-link mr-3" aria-label="Facebook">
+<footer class="pt-4 pb-2 bg-dark text-white">
+  <div class="mb-3">
+    <a href="https://www.facebook.com" target="_blank" class="social-link mr-3" aria-label="Facebook">
        <i class="fab fa-facebook-f"></i>
     </a>
     //...
@@ -123,7 +123,7 @@ Same applies to padding, just use `p` instead of `m`.
 
 Bootstrap uses a [flexbox grid](https://getbootstrap.com/docs/4.5/layout/grid/) for changes in the layout. Use `d-flex` classes to [enable flex behaviours](https://getbootstrap.com/docs/4.5/utilities/flex/#enable-flex-behaviors).
 
-You can specify to which breakpoint the flex grid will be applied. For example, if you want the flex layout to take effect at screens larger than 768px, use the `d-md-flex` class.
+You can specify at which breakpoint the flex grid will be applied. For example, if you want the flex layout to take effect at screens larger than 768px, use the `d-md-flex` class.
 
 1. Add classes of `d-flex justify-content-center` to the `div` element for the social links in the footer
 
@@ -133,6 +133,7 @@ You can specify to which breakpoint the flex grid will be applied. For example, 
 <div class="mb-2 d-flex justify-content-center">
   <a
      href="https://www.facebook.com"
+     target="_blank"
      class="social-link mr-3 d-inline-flex justify-content-center align-items-center"
      aria-label="Facebook"
   >
@@ -140,6 +141,7 @@ You can specify to which breakpoint the flex grid will be applied. For example, 
   </a>
   <a
     href="https://www.instagram.com"
+    target="_blank"
     class="social-link d-inline-flex justify-content-center align-items-center"
     aria-label="Instagram"
   >
@@ -160,23 +162,23 @@ You can specify to which breakpoint the flex grid will be applied. For example, 
 </section>
 ```
 
-## Background and text colours
+## Buttons
 
-Use [color classes](https://getbootstrap.com/docs/4.5/utilities/colors/) to change background and text colour.
+Use [button component](https://getbootstrap.com/docs/4.5/components/buttons/) to add styles to buttons.
 
-1. Add classes of `bg-dark` and `text-white` to the `footer` element in _index.html_
+1. Add classes of `btn btn-lg btn-primary` to the `button` element in _index.html_
 
 ```
-<footer class="container-fluid bg-dark-text-white">
-  //...
-</footer>
+<button type="button" onclick="buttonAlert()" class="btn btn-lg btn-primary">
+  Click me!
+</button>
 ```
 
 ## Jumbotron
 
-Use [jumbotron component](https://getbootstrap.com/docs/4.5/components/jumbotron/) for creating hero displays
+Use [jumbotron component](https://getbootstrap.com/docs/4.5/components/jumbotron/) for creating hero displays.
 
-1. Add the following classes to the hero section in _index.html_
+1. Add the following classes to the hero in _index.html_
 
 ```
 <!-- Jumbotron -->
@@ -187,10 +189,62 @@ Use [jumbotron component](https://getbootstrap.com/docs/4.5/components/jumbotron
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veniam labore ullam hic doloremque est debitis
           temporibus tenetur nisi quibusdam nesciunt quo, eligendi quos error libero minus quod. Autem, sunt unde.
      </p>
-     <button onclick="buttonAlert()" type="button" class="btn btn-primary btn-lg">Click me!</button>
+     //...
   </div>
 </div><!-- end of Jumbotron -->
-``` 
+```
+
+## Navingation
+
+Use [navbar component](https://getbootstrap.com/docs/4.5/components/navbar/) for main navigation. Use `fixed-top` class to make the navbar fixed to the top of the viewport. 
+
+If you do so, remember to add padding to the top of the main content as the fixed position takes the navbar out of the normal flow of the DOM.
+
+```
+<!-- Nav -->
+<nav class="navbar navbar-expand-md fixed-top navbar-light bg-light border-bottom">
+  //...
+</nav>
+
+<!-- Main -->
+<main class="pt-5">
+  //...
+</main>
+```
+***
+
+# Page 2
+
+1. Copy the `footer` element from _index.html_ to _page2.html_
+
+2. Copy the `nav` element from _index.html_ to _page2.html_, but remember to change the links
+
+3. Add padding top to the main content
+
+```
+<!-- Nav -->
+<nav class="navbar navbar-expand-md fixed-top navbar-light bg-light border-bottom">
+  <a class="pb-0 navbar-brand text-uppercase" href="../index.html">
+    <h1>Homework</h1>
+  </a>
+  //...
+  <div class="collapse navbar-collapse" id="mainNavigation">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="../index.html">Home</a>
+      </li>
+      //...
+    </ul>
+  </div>
+</nav>
+
+<!-- Main -->
+<main class="pt-5">
+   //...
+</main>
+```
+
+
 
 ## Responsive images
 
