@@ -67,7 +67,9 @@ Use [text alignment classes](https://getbootstrap.com/docs/4.5/utilities/text/) 
 ```
 <footer class="bg-dark text-white">
   //...
-  <p class="text-center">Made with <span class="heart">&hearts;</span> by Code First Girls &copy; 2019</p>
+  <p class="text-center">
+    Made with <span class="heart">&hearts;</span> by Code First Girls &copy; 2019
+  </p>
 </footer>
 ```
 
@@ -102,7 +104,12 @@ Same applies to padding, just use `p` instead of `m`.
 ```
 <footer class="pt-4 pb-2 bg-dark text-white">
   <div class="mb-3">
-    <a href="https://www.facebook.com" target="_blank" class="social-link mr-3" aria-label="Facebook">
+    <a
+      href="https://www.facebook.com"
+      target="_blank
+      class="social-link mr-3"
+      aria-label="Facebook"
+    >
        <i class="fab fa-facebook-f"></i>
     </a>
     //...
