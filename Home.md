@@ -312,7 +312,7 @@ Here is an example of a basic grid:
 
 The grid has **12 equal width columns** and each child element of the parent element with a class of `row` can span across all 12 columns or as many columns as you would like it to. You control this with the `col` class.
 
-- an element with a class of `col` will be divided into equal sized columns based on how many child elements there are within the parent element. In the above example, the width of each child would be 1/3 of the width of the parent element.
+- an element with a class of `col` will be divided into equal sized columns based on how many child elements there are within the parent element. In the above example, the width of each child would be 1/3 of the width of the parent element
 
 - an element with a class of `col-12` will be as wide as the parent element
 
