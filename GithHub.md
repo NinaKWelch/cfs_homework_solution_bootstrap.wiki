@@ -17,7 +17,11 @@ You should see that the Current Repository is _homework_bootstrap_ and the chang
 4. On the next screen, select **Push Origin**
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590357961/github_8_diwf5v.png)
+***
 
-5. Go back to your homework_bootstrap repository on your GitHub account
+5. Go to your _homework_bootstrap_ repository on your GitHub account
 
-The new co
+The new commit should have been added and the changed files and folders should have **Add to Github** next to them.
+
+You can make more changes to your project on your computer and do as many commits as you like.
+
