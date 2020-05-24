@@ -430,7 +430,7 @@ For example, if you want to change the primary background colour, assign a new v
 
 In this case, using the default `bg-primary` class in the HTML will result in a red background instead of the default blue.
 
-If you want to change a button colour, remember to change the colour of the focus, hover and active states as well. Chrome Dev Tools has an option to view these by clicking on the **:hov** option at the top of the style tab and selecting those steates.
+If you want to change a button colour, remember to change the colour of the focus, hover and active states as well. Chrome Dev Tools has an option to view these by clicking on the **:hov** option at the top of the style tab and selecting those states.
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590288671/devtools_3_rkxc9e.png)
 
