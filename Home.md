@@ -364,9 +364,9 @@ Now, the content within the `container` class has a **max-width** at each respon
 
 You can use [figure component](https://getbootstrap.com/docs/4.5/content/figures/) for the `figure` element.
 
-1. Add class of `figure` to the `figure` elements in _page2.html_
+1. Add class of `figure` to the `figure` elements
 
-2. Add classes of `figure-caption text-center` to the `figcaption` elements in _page2.html_
+2. Add classes of `figure-caption text-center` to the `figcaption` elements
 
 ```
 <figure class="figure">
