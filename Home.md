@@ -83,13 +83,15 @@ There are **four** breakpoints that have their own classes and they are small (5
 
 ## Margins and padding
 
-Use [margin and padding classes](https://getbootstrap.com/docs/4.5/utilities/spacing/) to add responsive spacing to your elements.
+Use [margin and padding classes](https://getbootstrap.com/docs/4.5/utilities/spacing/) to add responsive spacing to your elements. Bootstrap uses [rem units](https://www.w3schools.com/cssref/css_units.asp).
 
-- Use `m-` class together with one of the six properties (`0`, `1`, `2`, `3`, `4`, `5` and auto) to add the same top, right, bottom and left margin to all screen sizes: `<div class="m-3"></div>`.
+- Use `m-` class together with one of the six properties (`0`, `1`, `2`, `3`, `4`, `5` and auto) to add the same top, right, bottom and left margin to all screen sizes: `<div class="m-3"></div>`
 
-- Use `my-` for the same top and bottom margin: `<div class="my-1"></div>`.
+- Use `my-` for the same top and bottom margin: `<div class="my-1"></div>`
 
-- Use `mx-` for the same right and left margin: `<div class="mx-2"></div>`.
+- Use `mx-` for the same right and left margin: `<div class="mx-2"></div>`
+
+- Use `mx-auto` to center **block level elements with a set width** horizontally: `<div class="mx-auto"></div>`
 
 - Use `mt-` for top margin, `mr-` for right margin, `mb-` for bottom margin and `ml-` for left margin: `<div class="mt-3 mr-2 mb-4 ml-1"></div>`
 
