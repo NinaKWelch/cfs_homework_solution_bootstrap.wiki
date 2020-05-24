@@ -398,7 +398,7 @@ Use [table component](https://getbootstrap.com/docs/4.5/content/tables/) for `ta
 
 ## Responsive images
 
-Use `img-fluid` class for [responsive images](https://getbootstrap.com/docs/4.5/content/images/) that scale with the size of the viewport.
+Use `img-fluid` class for [responsive images](https://getbootstrap.com/docs/4.5/content/images/) that scale with the size of the viewport as and when needed. 
 
 ```
 <img src="..." class="img-fluid" alt="Responsive image">
