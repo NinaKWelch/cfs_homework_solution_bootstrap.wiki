@@ -366,12 +366,16 @@ You can use [figure component](https://getbootstrap.com/docs/4.5/content/figures
 ```
 <figure class="figure">
   //...
-    <figcaption class="figure-caption text-center">Whale Shark documentary form BBC</figcaption>
+    <figcaption class="figure-caption text-center">
+      Whale Shark documentary form BBC
+    </figcaption>
 </figure>
   
 <figure class="figure">
   //...
-    <figcaption class="figure-caption text-center">Construction toy demo</figcaption>
+    <figcaption class="figure-caption text-center">
+      Construction toy demo
+    </figcaption>
 </figure>
 ```
 
