@@ -271,7 +271,7 @@ Your homepage should look like this:
 
 ## Jumbotron
 
-1. Add classes of `jumbotron jumbotron-fluid mb-0` next to the `hero hero-image` class in _page2.html_
+1. Add classes of `jumbotron jumbotron-fluid mb-0` next to the `hero hero-image` classes
 
 2. Add classes of `container ml-0 px-4 text-white` to the inner `div`
 
