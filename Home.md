@@ -75,7 +75,7 @@ Use [text alignment classes](https://getbootstrap.com/docs/4.5/utilities/text/) 
 </footer>
 ```
 
-## Responsive breakpoints
+## Breakpoints for responsive design
 
 Bootstrap uses media queries to create [breakpoints](https://getbootstrap.com/docs/4.5/layout/overview/) for responsive layouts that adjust to different screen sizes. The default layout is for mobile phones that have a width of 575px or smaller.
 
