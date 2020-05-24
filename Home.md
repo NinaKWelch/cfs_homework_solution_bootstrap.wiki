@@ -235,7 +235,7 @@ If you do so, remember to add padding to the top of the main content as the fixe
 
 Your homepage should look like this:
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_600/v1590145134/homework_solution_bootstrap_1_qganyc.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_600/v1590323488/homework_solution_bootstrap_2_whyioz.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590145134/homework_solution_bootstrap_1_qganyc.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590323488/homework_solution_bootstrap_2_whyioz.png)
 ***
 
 # Page 2
