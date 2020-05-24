@@ -23,5 +23,8 @@ You should see that the Current Repository is _homework_bootstrap_ and the chang
 
 The new commit should have been added and the changed files and folders should have **Add to Github** next to them.
 
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590358472/github_9_a4meri.png)
+***
+
 You can make more changes to your project on your computer and do as many commits as you like.
 
