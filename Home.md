@@ -215,7 +215,7 @@ The `mb-0` removes the default margin form the `jumbotron` class.
 
 ## Navingation
 
-Use [navbar component](https://getbootstrap.com/docs/4.5/components/navbar/) for main navigation. Use `fixed-top` class to make the navbar fixed to the top of the viewport. 
+Use [navbar component](https://getbootstrap.com/docs/4.5/components/navbar/) for main navigation and add a `fixed-top` class to make the navbar fixed to the top of the viewport. 
 
 If you do so, remember to add padding to the top of the main content as the fixed position takes the navbar out of the normal flow of the DOM.
 
