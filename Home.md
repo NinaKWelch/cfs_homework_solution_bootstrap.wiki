@@ -1,4 +1,4 @@
-# Step by step guide to Homework Solution with Bootstrap.
+# Step by step guide to Homework Solution with Bootstrap
 
 ## Linking Bootstrap to your project
 
@@ -126,7 +126,7 @@ Same applies to padding, just use `p` instead of `m`.
 </section>
 ```
 
-## Grid
+## Flexbox grid
 
 Bootstrap uses a [flexbox grid](https://getbootstrap.com/docs/4.5/layout/grid/) for changes in the layout. Use `d-flex` classes to [enable flex behaviours](https://getbootstrap.com/docs/4.5/utilities/flex/#enable-flex-behaviors).
 
@@ -226,9 +226,10 @@ If you do so, remember to add padding to the top of the main content as the fixe
   //...
 </main>
 ```
+
 ***
 
-At this point, your homepage should look like this:
+Your homepage should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_600/v1590145134/homework_solution_bootstrap_1_qganyc.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_600/v1590145151/homework_solution_bootstrap_2_hnxgcj.png)
 ***
@@ -286,9 +287,9 @@ At this point, your homepage should look like this:
 </div>
 ```
 
-# Grid
+# Default grid
 
-In order to use Bootstrap's default [grid system](https://getbootstrap.com/docs/4.5/layout/grid/), the parent element has to be wrapped in a [container](https://getbootstrap.com/docs/4.5/layout/overview/).
+In order to use Bootstrap's [default grid](https://getbootstrap.com/docs/4.5/layout/grid/), the parent element has to be wrapped in a [container](https://getbootstrap.com/docs/4.5/layout/overview/).
 
 Here is an example of a basic grid:
 
@@ -391,3 +392,38 @@ Use [table component](https://getbootstrap.com/docs/4.5/content/tables/) for `ta
 </table>
 ```
 
+***
+
+Your page should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_600/v1590288664/homework_solution_bootstrap_3.html_foqhl9.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_600/v1590288680/homework_solution_bootstrap_4_moo6nj.png)
+
+***
+
+## Responsive images
+
+Use `img-fluid` class for [responsive images](https://getbootstrap.com/docs/4.5/content/images/) that scale with the size of the viewport.
+
+```
+<img src="..." class="img-fluid" alt="Responsive image">
+```
+
+# Customisation
+
+You may want to change the some of the default styling and the easiest way is to you assign a new value to the property you want to change. You can do this in your custom css file.
+
+Always add the link to your custom css file after the link to bootstrap in the head of your document. This way the custom styles can are the last in the cascade and the changes you made will be applied.
+
+Use Chrome Dev Tools to check which css class selector has the property you want to  change and then reassign it. 
+
+For example, if you want to change the primary background colour, you can do it like so:
+
+```
+.bg-primary {
+  background-color: red;
+}
+```
+
+Now, whenever you use the `bg-primary` in your code, it will be red instead of the default blue. If you want to change the default button colour, remember to change the colour of the focus, hover and active states as well. Chrome Dev Tools has an option to view these by clicking on the **:hov** option at the top of the style tab.
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590288671/devtools_3_rkxc9e.png)
