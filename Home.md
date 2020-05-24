@@ -118,10 +118,10 @@ Same applies to padding, just use `p` instead of `m`.
 </footer>
 ```
 
-4. Add a class of `my-5` to the `section` element in _index.html_
+4. Add a class of `my-md-5` to the `section` element in _index.html_
 
 ```
-<section id="gallery" class="image-gallery my-5">
+<section id="gallery" class="image-gallery my-md-5">
    //...
 </section>
 ```
@@ -185,11 +185,19 @@ Use [button component](https://getbootstrap.com/docs/4.5/components/buttons/) to
 
 Use [jumbotron component](https://getbootstrap.com/docs/4.5/components/jumbotron/) for creating hero displays.
 
-1. Add the following classes to the hero in _index.html_
+1. Add classes of `jumbotron jumbotron-fluid mb-0` next to the `hero` class in _index.html_
+
+The `mb-0` removes the default margin form the `jumbotron` class.
+
+2. Add classes of `container text-center` to the inner `div`
+
+3. Add a class of `display-4` to the `h2` element
+
+4. Add a class of `lead` to the `p` element
 
 ```
 <!-- Jumbotron -->
-<div class="jumbotron jumbotron-fluid">
+<div class="hero jumbotron jumbotron-fluid mb-0">
   <div class="container text-center">
      <h2 class="display-4">Welcome to my first HTML page!</h2>
      <p class="lead">
@@ -256,45 +264,126 @@ At this point, your homepage should look like this:
 </main>
 ```
 
+## Jumbotron
 
+1. Add classes of `jumbotron jumbotron-fluid mb-0` next to the `hero hero-image` class in _page2.html_
 
-## Responsive images
+2. Add classes of `container ml-0 px-4 text-white` to the inner `div`
 
-For [responsive images](https://getbootstrap.com/docs/4.5/content/images/), use the `img-fluid` class.
+3. Add a class of `display-4` to the `h2` element
 
-1. Add a class of `img-fluid` to the images in _index.html_
-
-```
-<section id="gallery">
-  <img src="./img/pic1.jpeg" class="img-fluid" alt="whaleshark">
-  <img src="./img/pic2.jpeg" class="img-fluid" alt="badger">
-  <img src="./img/pic3.jpeg" class="img-fluid" alt="cow">
-</section>
-```
-
-## Containers 
-
-In order to use Bootstrap's default grid system, the parent element has to be wrapped in a [container](https://getbootstrap.com/docs/4.5/layout/overview/) class.
-
-1. Add a class of `container-fluid` to `header` and `footer` elements in _index.html_
-
-This creates a container that is as wide as the viewport.
+4. Add a class of `lead` to the `p` element
 
 ```
-<body>
-  <header class="container-fluid">
+<div class="hero hero-image jumbotron jumbotron-fluid">
+  <div class="container ml-0 px-4 text-white">
+     <h2 class="display-4">Welcome to Page 2!</h2>
+     <p class="lead">
+       Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim nemo dolor consequatur fugit voluptatem facilis
+       saepe iure debitis distinctio cum libero atque laborum perferendis, officia quo quod eum, velit corrupti.
+     </p>
+  </div>
+</div>
+```
+
+# Grid
+
+In order to use Bootstrap's default [grid system](https://getbootstrap.com/docs/4.5/layout/grid/), the parent element has to be wrapped in a [container](https://getbootstrap.com/docs/4.5/layout/overview/).
+
+Here is an example of a basic grid:
+
+```
+<div class="container">
+  <div class="row">
+    <div class="col">
+      //...
+    </div>
+
+    <div class="col">
+      //...
+    </div>
+
+    <div class="col">
+      //...
+    </div>
+  </div>
+</div>
+```
+
+The grid has **12 equal width columns** and each child element of the parent element with a class of `row` can span across all 12 columns or as many columns as you would like it to. You control this with the `col` class.
+
+- an element with a class of `col` will be divided into equal sized columns based on how many child elements there are within the parent element. In the above example, the width of each child would be 1/3 of the width of the parent element.
+
+- an element with a class of `col-12` will be as wide as the parent element
+
+- an element with a class of `col-6` will be half the width of the parent element
+
+- two child elements inside a parent element with a class of `col-6` will be displayed side by side in two columns
+
+- three elements inside a parent element with a class of `col-4` will be displayed side by side in three columns
+
+The width of a child element with classes of `col-12 col-sm-6 col-md-4 col-lg-3` will be:
+
+- the same width as the parent element for screens 575px and smaller
+- half of the width of the parent element for screens between 576px and 767px (sm)
+- 1/3 of the width of the parent element for screens between 768px and 991px (md)
+- 1/4 of the width of the parent element for screens larger (or equal) than 992px (lg) 
+
+1. Add a class of `container` to the parent `div` element for the sections in _page2.html_
+
+Now, the content within the `container` class has a **max-width** at each responsive breakpoint. If you want the content to be as wide as the viewport, use `container-fluid` instead.
+
+2. Add a class of `row no-gutters justify-content-around mb-4` to the `section` element with an `id` of `media` in _page2.html_
+
+`no-gutters` class will remove default margin and padding form the grid.
+
+3. Add classes of `row justify-content-center mb-4` to the `section` element with an `id` of `poll` in _page2.html_
+
+4. Add classes of `col-11 col-sm-9 col-md-7 col-lg-5` to the inner `div` of the poll section
+
+```
+<div class="container">
+  <section id="media" class="media-gallery row no-gutters justify-content-around mb-4">
     //...
-  </header>
+  </section><!-- end of media -->
 
-  //...
-
-  <!-- Footer -->
-  <footer class="container-fluid">
-    //...
-  </footer>
-  //...
-</body>
+  <section id="poll" class="row justify-content-center mb-4">
+    <div class="col-11 col-sm-9 col-md-7 col-lg-5">
+      //...
+    </div>
+  </section><!-- end of poll -->
+<div>
 ```
 
+## Media Gallery
 
+You can use [figure component](https://getbootstrap.com/docs/4.5/content/figures/) for the `figure` element.
+
+1. Add class of `figure` to the `figure` elements in _page2.html_
+
+2. Add classes of `figure-caption text-center` to the `figcaption` elements in _page2.html_
+
+```
+<figure class="figure">
+  //...
+    <figcaption class="figure-caption text-center">Whale Shark documentary form BBC</figcaption>
+</figure>
+  
+<figure class="figure">
+  //...
+    <figcaption class="figure-caption text-center">Construction toy demo</figcaption>
+</figure>
+```
+
+## Table
+
+Use [table component](https://getbootstrap.com/docs/4.5/content/tables/) for `table` elements.
+
+1. Add classes of `table table-bordered table-striped` to the `table` element
+
+```
+<table class="table table-bordered table-striped">
+  //...
+</table>
+```
 
