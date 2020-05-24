@@ -396,7 +396,7 @@ Use [table component](https://getbootstrap.com/docs/4.5/content/tables/) for `ta
 
 Your page should look like this:
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_600/v1590288664/homework_solution_bootstrap_3.html_foqhl9.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_600/v1590288680/homework_solution_bootstrap_4_moo6nj.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590288664/homework_solution_bootstrap_3.html_foqhl9.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590288680/homework_solution_bootstrap_4_moo6nj.png)
 
 ***
 
@@ -424,6 +424,8 @@ For example, if you want to change the primary background colour, you can do it 
 }
 ```
 
-Now, whenever you use the `bg-primary` in your code, it will be red instead of the default blue. If you want to change the default button colour, remember to change the colour of the focus, hover and active states as well. Chrome Dev Tools has an option to view these by clicking on the **:hov** option at the top of the style tab.
+Now, whenever you use the `bg-primary` in your code, it will be red instead of the default blue.
+
+If you want to change the default button colour, remember to change the colour of the focus, hover and active states as well. Chrome Dev Tools has an option to view these by clicking on the **:hov** option at the top of the style tab.
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590288671/devtools_3_rkxc9e.png)
