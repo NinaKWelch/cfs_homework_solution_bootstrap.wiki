@@ -434,4 +434,18 @@ If you want to change a button colour, remember to change the colour of the hove
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590288671/devtools_3_rkxc9e.png)
 
+***
+
+# All done!
+
+## Demo
+
+https://ninakwelch.github.io/homework_solution_bootstrap/
+
+## Links
+
+- [completed index.html](https://github.com/NinaKWelch/homework_solution_bootstrap/blob/master/index.html)
+- [completed page2.html](https://github.com/NinaKWelch/homework_solution_bootstrap/blob/master/pages/page2.html)
+- [completed main.css](https://github.com/NinaKWelch/homework_solution_bootstrap/blob/master/css/main.css)
+
 
