@@ -103,7 +103,7 @@ Same applies to padding, just use `p` instead of `m`.
 
 2. Add a class of `mb-3` to the `div` element for the social links
 
-3. Add a class of `mr-3` to the first social link (Facebook)
+3. Add a class of `mr-3` next to the first link with the class of `social-link` (Facebook)
 
 ```
 <footer class="pt-4 pb-2 bg-dark text-white">
@@ -122,7 +122,7 @@ Same applies to padding, just use `p` instead of `m`.
 </footer>
 ```
 
-4. Add a class of `my-md-5` to the `section` element in _index.html_
+4. Add a class of `my-md-5` next to the `image-gallery` class
 
 ```
 <section id="gallery" class="image-gallery my-md-5">
@@ -134,11 +134,9 @@ Same applies to padding, just use `p` instead of `m`.
 
 Bootstrap uses a [flexbox grid](https://getbootstrap.com/docs/4.5/layout/grid/) for changes in the layout. Use `d-flex` classes to [enable flex behaviours](https://getbootstrap.com/docs/4.5/utilities/flex/#enable-flex-behaviors).
 
-You can specify at which breakpoint the flex grid will be applied. For example, if you want the flex layout to take effect at screens larger than 768px, use the `d-md-flex` class.
+1. Add classes of `d-flex justify-content-center` to the parent `div` element for the social links
 
-1. Add classes of `d-flex justify-content-center` to the `div` element for the social links in the footer
-
-2. Add classes of `d-inline-flex justify-content-center align-items-center` to the social links
+2. Add classes of `d-inline-flex justify-content-center align-items-center` next to the `social-link` class
 
 ```
 <div class="mb-2 d-flex justify-content-center">
@@ -161,12 +159,14 @@ You can specify at which breakpoint the flex grid will be applied. For example, 
 </div>  
 ```
 
-3. Add classes of `d-md-flex justify-content-around align-items-center` to the `section` element in _index.html_
+You can specify at which breakpoint the flex grid will be applied. For example, if you want the flex layout to take effect at screens larger than 768px, use the `d-md-flex` class.
+
+3. Add classes of `d-md-flex justify-content-around align-items-center` next to the `image-gallery` class
 
 4. Change the order of images on screens larger than 768px with `order-md-` class
 
 ```
-<section id="gallery" class=""image-gallery my-5 d-md-flex justify-content-around align-items-centerr">
+<section id="gallery" class="image-gallery my-5 d-md-flex justify-content-around align-items-center">
   <img src="./img/pic1.jpeg" class="order-md-1" alt="whaleshark">
   <img src="./img/pic2.jpeg" class="order-md-3" alt="badger">
   <img src="./img/pic3.jpeg" class="order-md-2" alt="cow">
