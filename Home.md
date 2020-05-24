@@ -54,6 +54,8 @@
 
 These scripts are required for some of the Bootstrap's inbuilt functionality like menu toggle buttons, carousel  slides, modals and scroll behaviour.
 
+[jQuery](https://jquery.com/) is a JavaScript library designed to simplify HTML DOM tree traversal and manipulation, as well as event handling. More about Bootstrap and JavaScript [here](https://getbootstrap.com/docs/4.2/getting-started/javascript/).
+
 ## Background and text
 
 Use [color classes](https://getbootstrap.com/docs/4.5/utilities/colors/) to change background and text colour.
