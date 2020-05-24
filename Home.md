@@ -392,14 +392,6 @@ Use [table component](https://getbootstrap.com/docs/4.5/content/tables/) for `ta
 </table>
 ```
 
-***
-
-Your page should look like this:
-
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590288664/homework_solution_bootstrap_3.html_foqhl9.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590288680/homework_solution_bootstrap_4_moo6nj.png)
-
-***
-
 ## Responsive images
 
 Use `img-fluid` class for [responsive images](https://getbootstrap.com/docs/4.5/content/images/) that scale with the size of the viewport.
@@ -408,15 +400,23 @@ Use `img-fluid` class for [responsive images](https://getbootstrap.com/docs/4.5/
 <img src="..." class="img-fluid" alt="Responsive image">
 ```
 
+***
+
+Your page should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590288664/homework_solution_bootstrap_3.html_foqhl9.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590288680/homework_solution_bootstrap_4_moo6nj.png)
+
+***
+
 # Customisation
 
-You may want to change the some of the default styling and the easiest way is to you assign a new value to the property you want to change. You can do this in your custom css file.
+You may want to change some of the Bootstrap default styling and the easiest way to do it is to assign a new value to the property you want to change. You can do this in your custom css file.
 
-Always add the link to your custom css file after the link to bootstrap in the head of your document. This way the custom styles can are the last in the cascade and the changes you made will be applied.
+Always add the link to your custom css file **after** the link to bootstrap in the head of your document. This way the custom styles are applied last.
 
-Use Chrome Dev Tools to check which css class selector has the property you want to  change and then reassign it. 
+Use Chrome Dev Tools to check which css class selector has the property you want to change and then reassign it. 
 
-For example, if you want to change the primary background colour, you can do it like so:
+For example, if you want to change the primary background colour, assign a new value to the `background-color` property of the `bg-primary` class selector:
 
 ```
 .bg-primary {
@@ -424,8 +424,9 @@ For example, if you want to change the primary background colour, you can do it 
 }
 ```
 
-Now, whenever you use the `bg-primary` in your code, it will be red instead of the default blue.
+In this case, using the default `bg-primary` class in the HTML will result in a red background instead of the default blue.
 
-If you want to change the default button colour, remember to change the colour of the focus, hover and active states as well. Chrome Dev Tools has an option to view these by clicking on the **:hov** option at the top of the style tab.
+If you want to change a button colour, remember to change the colour of the focus, hover and active states as well. Chrome Dev Tools has an option to view these by clicking on the **:hov** option at the top of the style tab.
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590288671/devtools_3_rkxc9e.png)
+
