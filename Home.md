@@ -2,7 +2,7 @@
 
 ## Linking Bootstrap to your project
 
-1. Add a link to Bootstrap to the `head` element of each HTML page before any other stylesheets
+1. Add a link to Bootstrap styles to the `head` element of each HTML page before any other stylesheets
 
 2. Add a link to Font Awesome icons to the `head` element of each HTML page
 
