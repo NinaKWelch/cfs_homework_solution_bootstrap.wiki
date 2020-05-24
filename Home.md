@@ -338,11 +338,11 @@ The width of a child element with classes of `col-12 col-sm-6 col-md-4 col-lg-3`
 
 Now, the content within the `container` class has a **max-width** at each responsive breakpoint. If you want the content to be as wide as the viewport use `container-fluid` instead.
 
-2. Add a class of `row no-gutters justify-content-around mb-4` to the `section` element with an `id` of `media` in _page2.html_
+2. Add a class of `row no-gutters justify-content-around mb-4` next to the `media-gallery` class
 
-`no-gutters` class will remove default margin and padding form the grid. 
+`no-gutters` will remove default margin and padding form the grid. 
 
-3. Add classes of `row justify-content-center mb-4` to the `section` element with an `id` of `poll` in _page2.html_
+3. Add classes of `row justify-content-center mb-4` to the `section` element with an `id` of `poll`
 
 4. Add classes of `col-11 col-sm-9 col-md-7 col-lg-5` to the inner `div` of the poll section
 
