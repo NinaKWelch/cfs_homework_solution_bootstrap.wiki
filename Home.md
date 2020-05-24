@@ -287,7 +287,7 @@ Your homepage should look like this:
 </div>
 ```
 
-# Default grid
+## Default grid
 
 In order to use Bootstrap's [default grid](https://getbootstrap.com/docs/4.5/layout/grid/), the parent element has to be wrapped in a [container](https://getbootstrap.com/docs/4.5/layout/overview/).
 
