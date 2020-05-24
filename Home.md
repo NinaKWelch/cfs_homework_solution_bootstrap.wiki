@@ -1,4 +1,4 @@
-# Step by step guide to Homework Solution with Bootstrap
+# Step by step guide to completing Module 2 homework with Bootstrap
 
 ## Linking Bootstrap to your project
 
