@@ -2,7 +2,7 @@
 
 ## Linking Bootstrap to your project
 
-1. Add a link to Bootstrap styles to the `head` element of each HTML page before any other stylesheets
+1. Add a link to Bootstrap styles to the `head` element of each HTML page **before** any other stylesheets
 
 2. Add a link to Font Awesome icons to the `head` element of each HTML page
 
@@ -54,15 +54,15 @@
 
 These scripts are required for some of the Bootstrap's inbuilt functionality like menu toggle buttons, carousel  slides, modals and scroll behaviour.
 
-[jQuery](https://jquery.com/) is a JavaScript library designed to simplify HTML DOM tree traversal and manipulation, as well as event handling. More about Bootstrap and JavaScript [here](https://getbootstrap.com/docs/4.2/getting-started/javascript/).
+[jQuery](https://jquery.com/) is a JavaScript library designed to simplify HTML DOM manipulation and event handling. More about Bootstrap and JavaScript [here](https://getbootstrap.com/docs/4.2/getting-started/javascript/).
 
 ## Background and text
 
-Use [color classes](https://getbootstrap.com/docs/4.5/utilities/colors/) to change background and text colour.
+To change background and text colour, use [color classes](https://getbootstrap.com/docs/4.5/utilities/colors/).
 
-Use [text alignment classes](https://getbootstrap.com/docs/4.5/utilities/text/) for aligning text.
+To align text, use [text alignment classes](https://getbootstrap.com/docs/4.5/utilities/text/).
 
-1. Add classes of `bg-dark` and `text-white` to the `footer` element in _index.html_
+1. Add classes of `bg-dark text-white` to the `footer` element in _index.html_
 
 2. Add class of `text-center` to the `p` element in the footer
 
