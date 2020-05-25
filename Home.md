@@ -62,9 +62,9 @@ To change background and text colour, use [color classes](https://getbootstrap.c
 
 To align text, use [text alignment classes](https://getbootstrap.com/docs/4.5/utilities/text/).
 
-1. Add classes of `bg-dark text-white` to the `footer` element in _index.html_
+1. Add classes of `bg-dark text-white` to the `footer` element
 
-2. Add class of `text-center` to the `p` element in the footer
+2. Add a class of `text-center` to the `p` element in the footer
 
 ```
 <footer class="bg-dark text-white">
@@ -77,19 +77,23 @@ To align text, use [text alignment classes](https://getbootstrap.com/docs/4.5/ut
 
 ## Breakpoints for mobile first responsive design
 
-Bootstrap uses media queries to create [breakpoints](https://getbootstrap.com/docs/4.5/layout/overview/) for responsive layouts that adjust to different screen sizes. The default layout is for mobile phones that have a width of 575px or smaller.
+Bootstrap uses media queries for responsive layouts. There are four [breakpoints](https://getbootstrap.com/docs/4.5/layout/overview/) and a default layout, all with their own classes. 
 
-There are **four** breakpoints that have their own classes and they are small (576px), medium (768px), large (992px) and extra large (1200px). 
+- the default classes apply to any screen size
+- **sm** classes apply to screens between 576px and 767px
+- **md** classes apply to screens between 768px and 991px
+- **lg** classes apply to screens between 992px and 1199px
+- **xl** classes apply to screens that are 1200px or wider
 
 ## Margins and padding
 
-Use [margin and padding classes](https://getbootstrap.com/docs/4.5/utilities/spacing/) to add responsive spacing to your elements. Bootstrap uses [rem units](https://www.w3schools.com/cssref/css_units.asp).
+To add spacing, use [margin and padding classes](https://getbootstrap.com/docs/4.5/utilities/spacing/). Bootstrap uses [rem units](https://www.w3schools.com/cssref/css_units.asp).
 
-- Use `m-` class together with one of the six properties (`0`, `1`, `2`, `3`, `4`, `5` and auto) to add the same top, right, bottom and left margin to all screen sizes: `<div class="m-3"></div>`
+- Use `m-` class together with one of the six options (`0`, `1`, `2`, `3`, `4` and `5`) to add the same top, right, bottom and left margin to all screen sizes: `<div class="m-3"></div>`
 
-- Use `my-` for the same top and bottom margin: `<div class="my-1"></div>`
+- Use `my-` with one of the six options for the same top and bottom margin: `<div class="my-1"></div>`
 
-- Use `mx-` for the same right and left margin: `<div class="mx-2"></div>`
+- Use `mx-` with one of the six options for the same right and left margin: `<div class="mx-2"></div>`
 
 - Use `mx-auto` to center **block level elements with a set width** horizontally: `<div class="mx-auto"></div>`
 
@@ -99,11 +103,11 @@ Use [margin and padding classes](https://getbootstrap.com/docs/4.5/utilities/spa
 
 Same applies to padding, just use `p` instead of `m`.
 
-1. Add classes of `pt-4 pb-2` to the `footer` element in _index.html_
+1. Add classes of `pt-4 pb-2` to the `footer` element
 
-2. Add a class of `mb-3` to the `div` element for the social links
+2. Add a class of `mb-3` to the parent `div` element for the social links
 
-3. Add a class of `mr-3` next to the first link with the class of `social-link` (Facebook)
+3. Add a class of `mr-3` next to the first social link (Facebook)
 
 ```
 <footer class="pt-4 pb-2 bg-dark text-white">
@@ -132,7 +136,7 @@ Same applies to padding, just use `p` instead of `m`.
 
 ## Flexbox grid
 
-Bootstrap uses a [flexbox grid](https://getbootstrap.com/docs/4.5/layout/grid/) for changes in the layout. Use `d-flex` classes to [enable flex behaviours](https://getbootstrap.com/docs/4.5/utilities/flex/#enable-flex-behaviors).
+To [enable flex behaviours](https://getbootstrap.com/docs/4.5/utilities/flex/#enable-flex-behaviors), use `d-flex` classes. More about Bootstrap flexbox grid [here](https://getbootstrap.com/docs/4.5/layout/grid/).
 
 1. Add classes of `d-flex justify-content-center` to the parent `div` element for the social links
 
@@ -175,9 +179,9 @@ You can specify at which breakpoint the flex grid will be applied. For example, 
 
 ## Buttons
 
-Use [button component](https://getbootstrap.com/docs/4.5/components/buttons/) to add styles to buttons.
+You can style buttons with the [button component](https://getbootstrap.com/docs/4.5/components/buttons/).
 
-1. Add classes of `btn btn-lg btn-primary` to the `button` element in _index.html_
+1. Add classes of `btn btn-lg btn-primary` to the `button` element
 
 ```
 <button type="button" onclick="buttonAlert()" class="btn btn-lg btn-primary">
@@ -187,7 +191,7 @@ Use [button component](https://getbootstrap.com/docs/4.5/components/buttons/) to
 
 ## Jumbotron
 
-Use [jumbotron component](https://getbootstrap.com/docs/4.5/components/jumbotron/) for creating hero displays.
+You can create hero displays with the[jumbotron component](https://getbootstrap.com/docs/4.5/components/jumbotron/).
 
 1. Add classes of `jumbotron jumbotron-fluid mb-0` next to the `hero` class in _index.html_
 
@@ -215,9 +219,9 @@ The `mb-0` removes the default margin form the `jumbotron` class.
 
 ## Navingation
 
-Use [navbar component](https://getbootstrap.com/docs/4.5/components/navbar/) for main navigation and add a `fixed-top` class to make the navbar fixed to the top of the viewport. 
+You can create a top navigation bar with the [navbar component](https://getbootstrap.com/docs/4.5/components/navbar/).
 
-If you do so, remember to add padding to the top of the main content as the fixed position takes the navbar out of the normal flow of the DOM.
+To make the navbar fixed to the top of the viewport, use the `fixed-top` class. If you do so, remember to **add padding** to the top of the main content as the fixed position takes the navbar out of the normal flow of the DOM.
 
 ```
 <!-- Nav -->
@@ -416,7 +420,7 @@ Your page should look like this:
 
 You may want to change some of the Bootstrap default styling and the easiest way to do it is to assign a new value to the property you want to change. You can do this in your custom css file.
 
-Always add the link to your custom css file **after** the link to bootstrap in the head of your document. This way the custom styles are applied last.
+Always add the link to your custom css file **after** the link to Bootstrap in the head of your document. This way the custom styles are applied last.
 
 Use Chrome Dev Tools to check which css class selector has the property you want to change and then reassign it. 
 
