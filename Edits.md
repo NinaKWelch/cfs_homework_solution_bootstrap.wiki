@@ -235,13 +235,6 @@ To make the navbar fixed to the top of the viewport, use the `fixed-top` class. 
 </main>
 ```
 
-***
-
-Your homepage should look like this:
-
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590145134/homework_solution_bootstrap_1_qganyc.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590323488/homework_solution_bootstrap_2_whyioz.png)
-***
-
 # Page 2
 
 1. Copy the `footer` element from _index.html_ to _page2.html_
@@ -408,14 +401,6 @@ Use `img-fluid` class for [responsive images](https://getbootstrap.com/docs/4.5/
 <img src="..." class="img-fluid" alt="Responsive image">
 ```
 
-***
-
-Your page should look like this:
-
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590288664/homework_solution_bootstrap_3.html_foqhl9.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_570/v1590288680/homework_solution_bootstrap_4_moo6nj.png)
-
-***
-
 # Customisation
 
 You may want to change some of the Bootstrap default styling and the easiest way to do it is to assign a new value to the property you want to change. You can do this in your custom css file.
@@ -435,21 +420,4 @@ For example, if you want to change the primary background colour, assign a new v
 In this case, using the default `bg-primary` class in the HTML will result in a red background instead of the default blue.
 
 If you want to change a button colour, remember to change the colour of the hover and active states as well. Chrome Dev Tools has an option to view these by clicking on the **:hov** option at the top of the style tab and selecting those states.
-
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590288671/devtools_3_rkxc9e.png)
-
-***
-
-# All done!
-
-## Demo
-
-https://ninakwelch.github.io/homework_solution_bootstrap/
-
-## Links
-
-- [completed index.html](https://github.com/NinaKWelch/homework_solution_bootstrap/blob/master/index.html)
-- [completed page2.html](https://github.com/NinaKWelch/homework_solution_bootstrap/blob/master/pages/page2.html)
-- [completed main.css](https://github.com/NinaKWelch/homework_solution_bootstrap/blob/master/css/main.css)
-
 
