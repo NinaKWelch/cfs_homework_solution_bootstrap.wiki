@@ -191,7 +191,7 @@ You can style buttons with the [button component](https://getbootstrap.com/docs/
 
 ## Jumbotron
 
-You can create hero displays with the[jumbotron component](https://getbootstrap.com/docs/4.5/components/jumbotron/).
+You can create hero displays with the [jumbotron component](https://getbootstrap.com/docs/4.5/components/jumbotron/).
 
 1. Add classes of `jumbotron jumbotron-fluid mb-0` next to the `hero` class in _index.html_
 
